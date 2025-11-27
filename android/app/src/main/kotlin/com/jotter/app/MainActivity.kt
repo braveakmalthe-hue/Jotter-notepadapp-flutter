@@ -1,4 +1,4 @@
-package com.example.myapp
+package com.jotter.app
 
 import io.flutter.embedding.android.FlutterActivity
 

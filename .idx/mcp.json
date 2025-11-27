@@ -1,24 +1,13 @@
 {
   "mcpServers": {
-    "dart": {
-      "command": "dart",
-      "args": [
-        "mcp-server"
-      ]
-    },
-    "firebase": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "firebase-tools@latest",
-        "experimental:mcp"
-      ]
-    },
-    "Testsprite": {
+    "TestSprite": {
       "command": "npx",
       "args": [
         "@testsprite/testsprite-mcp@latest"
-      ]
+      ],
+      "env": {
+        "API_KEY": "sk-user-gyYdpUreWK5NdjYxYfyNboGv1PJys9nZ3h0LolF0HMoC46e_4K_Z9LD8w8m3U4_VsdakfV_GCzoxAMwnsOzFz4Dpd6nfXa7jXZsQHyovFc1XUxgmHH0Q9bq0Hff7KsjKXmE"
+      }
     }
   }
 }
